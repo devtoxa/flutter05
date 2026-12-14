@@ -155,4 +155,9 @@ class MyTodoState extends State<MyTodo> {
       ),
     );
   }
+  @override
+  void dispose(){
+    _textController.dispose();
+    super.dispose();
+  }
 }
